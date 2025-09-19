@@ -1,0 +1,29 @@
+.note-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.note-card h3 {
+  margin: 0;
+}
+
+.note-card button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.note-card button:hover {
+  opacity: 0.8;
+}
+
+.note-card input, .note-card textarea {
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
